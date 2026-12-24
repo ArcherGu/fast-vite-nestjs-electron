@@ -19,7 +19,7 @@ overrides:
   follow-redirects@>=1.16.0 <=1.16.1: ^1.16.2
   http-cache-semantics@<4.3.0: ^4.3.0
   joi@>=18.0.0 <18.3.1: ^18.3.1
-  plist@<5.0.1: ^5.2.2
+  plist@<5.0.1: ^6.0.0
   source-map-js@>=1.0.0 <1.2.2: ^1.2.2
   tar@<8.0.2: ^8.1.2
   tinypool@<2.1.2: ^2.1.2
