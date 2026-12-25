@@ -34,7 +34,7 @@
     "rimraf": "6.1.6",
     "simple-git-hooks": "2.14.0",
     "typescript": "npm:@typescript/typescript6@6.0.2",
-    "vite": "8.4.5",
+    "vite": "8.4.6",
     "vite-plugin-doubleshot": "0.0.26",
     "vue-tsc": "3.4.4"
   },
